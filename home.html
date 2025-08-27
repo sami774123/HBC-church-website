@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="home.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
     <title>HBC Website</title>
     
 </head>
@@ -63,14 +64,7 @@
                     <a href="prayer.html" class="btn">Request Prayer</a>
                 </div>
                 
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-video"></i>
-                    </div>
-                    <h3>Live Streaming</h3>
-                    <p>Join our services online from anywhere</p>
-                    <a href="live.html" class="btn">Watch Live</a>
-                </div>
+                
                 
                 <div class="feature-card">
                     <div class="feature-icon">
@@ -168,6 +162,13 @@
         </div>
     </footer>
 
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+            document.querySelector('.nav-menu').classList.toggle('active');
+        });
+    </script>
 
 
 </body>
