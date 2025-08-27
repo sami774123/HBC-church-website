@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prayer Request - HBC</title>
+    <link rel="stylesheet" href="prayer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="https://www.contactdetails.info/admin/managebussinesscards/bussinesscardlogos/173027blob" style="width: 70px;" alt="HBC Church Logo">
+            </div>
+            <div class="logo-title">HBC Church</div>
+            <ul class="nav-menu">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="sermons.html">Sermons</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="giving.html">Giving</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+     <!-- Page Header -->
+     <section class="page-header">
+        <div class="container">
+            <h1>Prayer Requests</h1>
+            <ul class="breadcrumb">
+                <li><a href="index.html">Home</a></li>
+                <li><i class="fas fa-chevron-right"></i></li>
+                <li>Prayer</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Prayer Section -->
+    <section class="prayer-section">
+        <div class="container">
+            <h2 class="section-title">Share Your Prayer Request</h2>
+            
+            <div class="prayer-container">
+                <div class="prayer-form">
+                    <form id="prayerRequestForm">
+                        <div class="form-group">
+                            <label for="name">Your Name (Optional)</label>
+                            <input type="text" id="name" placeholder="Enter your name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email (Optional)</label>
+                            <input type="email" id="email" placeholder="Enter your email">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="request">Prayer Request *</label>
+                            <textarea id="request" placeholder="Please share your prayer need" required></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Privacy Setting</label>
+                            <div class="privacy-options">
+                                <div class="privacy-option selected">
+                                    <i class="fas fa-lock-open"></i>
+                                    <div>Public</div>
+                                    <small>Share with church</small>
+                                </div>
+                                <div class="privacy-option">
+                                    <i class="fas fa-user-friends"></i>
+                                    <div>Private</div>
+                                    <small>Pastors only</small>
+                                </div>
+                                <div class="privacy-option">
+                                    <i class="fas fa-lock"></i>
+                                    <div>Anonymous</div>
+                                    <small>Completely private</small>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn">Submit Prayer Request</button>
+                    </form>
+                </div>
+                
+                <div class="prayer-info">
+                    <div class="prayer-promise">
+                        <i class="fas fa-hands-praying"></i>
+                        <h3>We're Here to Pray With You</h3>
+                        <p>Our prayer team is committed to lifting up your requests to God. Whether you're celebrating a joy or facing a challenge, we want to support you in prayer.</p>
+                    </div>
+                    
+                    <div class="bible-verse">
+                        "Do not be anxious about anything, but in every situation, by prayer and petition, with thanksgiving, present your requests to God." - Philippians 4:6
+                    </div>
+                    
+                    <div class="prayer-faq">
+                        <h3>Prayer FAQs</h3>
+                        <div class="faq-item">
+                            <div class="faq-question">How often does the prayer team meet?</div>
+                            <p>Our prayer team meets every Wednesday evening at 6:30 PM to pray over all requests received that week.</p>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <div class="faq-question">Can I request prayer for someone else?</div>
+                            <p>Absolutely! Please feel free to submit prayer requests for friends, family members, or any needs you're aware of.</p>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <div class="faq-question">How can I join the prayer team?</div>
+                            <p>If you're interested in joining our prayer ministry, please contact Pastor Sarah at prayer@gracechurch.org</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prayer Wall Section -->
+    <section class="prayer-wall-section">
+        <div class="container">
+            <h2 class="section-title">Prayer Wall</h2>
+            <p style="text-align: center; margin-bottom: 30px;">Join us in praying for these requests from our church family</p>
+            
+            <div class="prayer-wall-filters">
+                <button class="filter-btn active">All Requests</button>
+                <button class="filter-btn">Recent</button>
+                <button class="filter-btn">Healing</button>
+                <button class="filter-btn">Thanksgiving</button>
+                <button class="filter-btn">Family</button>
+            </div>
+            
+            <div class="prayer-wall">
+                <div class="prayer-card">
+                    <div class="prayer-privacy">
+                        <i class="fas fa-lock-open"></i> Public
+                    </div>
+                    <div class="prayer-content">
+                        <p>Please pray for my mother who is having surgery on Thursday. Pray for the surgeons' wisdom and for her complete healing and recovery.</p>
+                    </div>
+                    <div class="prayer-meta">
+                        <span>Submitted by: Jennifer</span>
+                        <span>2 days ago</span>
+                    </div>
+                    <div class="prayer-actions">
+                        <button class="prayer-btn"><i class="fas fa-pray"></i> I Prayed</button>
+                        <button class="prayer-btn"><i class="fas fa-heart"></i> Encourage</button>
+                    </div>
+                </div>
+                
+                <div class="prayer-card">
+                    <div class="prayer-privacy">
+                        <i class="fas fa-lock-open"></i> Public
+                    </div>
+                    <div class="prayer-content">
+                        <p>Thank God with me! I got the job I've been praying for. God's timing is perfect and I'm so grateful for this opportunity.</p>
+                    </div>
+                    <div class="prayer-meta">
+                        <span>Submitted by: Michael</span>
+                        <span>3 days ago</span>
+                    </div>
+                    <div class="prayer-actions">
+                        <button class="prayer-btn"><i class="fas fa-pray"></i> I Prayed</button>
+                        <button class="prayer-btn"><i class="fas fa-heart"></i> Encourage</button>
+                    </div>
+                </div>
+                
+                <div class="prayer-card anonymous">
+                    <div class="prayer-privacy">
+                        <i class="fas fa-lock"></i> Anonymous
+                    </div>
+                    <div class="prayer-content">
+                        <p>Please pray for my marriage. We're going through a difficult time and need God's healing and guidance to restore our relationship.</p>
+                    </div>
+                    <div class="prayer-meta">
+                        <span>Submitted anonymously</span>
+                        <span>5 days ago</span>
+                    </div>
+                    <div class="prayer-actions">
+                        <button class="prayer-btn"><i class="fas fa-pray"></i> I Prayed</button>
+                        <button class="prayer-btn"><i class="fas fa-heart"></i> Encourage</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Church Street, City, State</p>
+                    <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> info@gracechurch.org</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="about.html">About Us</a>
+                    <a href="sermons.html">Sermons</a>
+                    <a href="events.html">Events</a>
+                    <a href="giving.html">Giving</a>
+                    <a href="prayer.html">Prayer</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <p>Follow us on social media for updates and inspiration</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Grace Community Church. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+            document.querySelector('.nav-menu').classList.toggle('active');
+        });
+        
+        // Privacy options selection
+        const privacyOptions = document.querySelectorAll('.privacy-option');
+        privacyOptions.forEach(option => {
+            option.addEventListener('click', function() {
+                privacyOptions.forEach(opt => opt.classList.remove('selected'));
+                this.classList.add('selected');
+            });
+        });
+        
+        // Prayer filter buttons
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        filterButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+        
+        // Form submission
+        document.getElementById('prayerRequestForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for sharing your prayer request. Our prayer team will lift this up to God.');
+            this.reset();
+        });
+        
+        // Prayer action buttons
+        const prayerButtons = document.querySelectorAll('.prayer-btn');
+        prayerButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const card = this.closest('.prayer-card');
+                if (this.querySelector('.fa-pray')) {
+                    this.innerHTML = '<i class="fas fa-check"></i> Prayed';
+                    this.style.background = 'var(--accent)';
+                } else if (this.querySelector('.fa-heart')) {
+                    const count = this.dataset.count ? parseInt(this.dataset.count) + 1 : 1;
+                    this.dataset.count = count;
+                    this.innerHTML = `<i class="fas fa-heart"></i> Encouraged (${count})`;
+                }
+            });
+        });
+    </script>
+</body>
+</html>
