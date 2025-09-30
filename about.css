@@ -29,12 +29,15 @@ body {
 }
 
  /* Header Styles */
- header {
+header {
     background: var(--white);
     box-shadow: var(--shadow);
     position: sticky;
     top: 0;
     z-index: 100;
+}
+header .logo img {
+    height: 40px;
 }
 
 .nav-container {
@@ -49,7 +52,6 @@ body {
     font-size: 2rem;
     font-weight: 600;
     color: var(--primary);
-    text-decoration: none;
 }
 
 .nav-menu {
@@ -65,7 +67,7 @@ body {
     transition: color 0.3s;
 }
 
-.nav-menu a:hover, .nav-menu a.active {
+.nav-menu a:hover {
     color: var(--accent);
 }
 

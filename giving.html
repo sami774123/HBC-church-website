@@ -3,17 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HBC - Online Giving</title>
-    <link rel="stylesheet" href="giving.css">
+    <title>Giving - Hiwot Berhan Church</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="giving.css">
+
 </head>
 <body>
-    <div class="container">
-        <header>
+   
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="https://www.contactdetails.info/admin/managebussinesscards/bussinesscardlogos/173027blob" width="60px" alt="HBC Church Logo">
+            </div>
             <div class="logo-title">Hiwot Berhan Church</div>
-            <div class="tagline">Support our mission and ministries through online giving</div>
-        </header>
+            <ul class="nav-menu">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="sermons.html">Sermons</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="giving.html">Giving</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    
+    <section class="page-header">
+        <div class="container">
+            <h1>Ways to Give</h1>
+            <ul class="page-first">
+                <li><a href="home.html">Home</a></li>
+                <li><i class="fas fa-chevron-right"></i></li>
+                <li>Giving</li>
+            </ul>
+        </div>
+    </section>
+
+    <div class="container">
+        
         
         <div class="giving-container">
             <div class="giving-options">
@@ -46,8 +77,8 @@
                 <div class="option">
                     <i class="fas fa-child"></i>
                     <div class="option-content">
-                        <div class="option-title">Youth Programs</div>
-                        <div class="option-desc">Fund activities and programs for our youth</div>
+                        <div class="option-title">Street Children's</div>
+                        <div class="option-desc">Fund activities and programs for street childrens</div>
                     </div>
                 </div>
                 
@@ -66,14 +97,14 @@
                 <div class="form-group">
                     <label>Donation Amount</label>
                     <div class="amount-options">
-                        <div class="amount-option">$25</div>
-                        <div class="amount-option">$50</div>
-                        <div class="amount-option selected">$100</div>
-                        <div class="amount-option">$250</div>
+                        <div class="amount-option">500</div>
+                        <div class="amount-option">1000</div>
+                        <div class="amount-option selected">2500</div>
+                        <div class="amount-option">5000</div>
                     </div>
                     
                     <div class="custom-amount">
-                        <span>$</span>
+                        <span></span>
                         <input type="number" placeholder="Other amount">
                     </div>
                 </div>
@@ -93,27 +124,27 @@
                     <div class="payment-methods">
                         <div class="payment-method selected">
                             <i class="fab fa-cc-visa"></i>
-                            <div>Card</div>
+                            <div>CBE Birr</div>
                         </div>
                         <div class="payment-method">
-                            <i class="fab fa-telebirr"></i>
+                            
                             <div>Telebirr</div>
                         </div>
                         <div class="payment-method">
                             <i class="fas fa-university"></i>
-                            <div>Bank</div>
+                            <div>Other Bank</div>
                         </div>
                     </div>
                 </div>
                 
                 <div class="form-group">
                     <label>Full Name</label>
-                    <input type="text" placeholder="John Smith">
+                    <input type="text" placeholder="">
                 </div>
                 
                 <div class="form-group">
                     <label>Email</label>
-                    <input type="email" placeholder="john.smith@example.com">
+                    <input type="email" placeholder="">
                 </div>
                 
                 <button class="btn">Continue to Payment</button>
@@ -130,10 +161,9 @@
         </div>
         
         <footer>
-            <p>© 2025 Hiwot Berhan Church. All rights reserved.</p>
-            <p>Questions about giving? Contact us at giving@gracechurch.org or (123) 456-7890</p>
+            <p>© 2025 HBC. All rights reserved.</p>
+            <p>Questions about giving? Contact us at 0920039040</p>
         </footer>
-    </div>
 
     <script>
         // Option selection
@@ -160,5 +190,7 @@
             });
         });
     </script>
-</body>
+    </div>
+
+    </body>
 </html>
